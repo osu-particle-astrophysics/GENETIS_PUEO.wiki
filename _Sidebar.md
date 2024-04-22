@@ -1,0 +1,9 @@
+# **GENETIS PUEO Wiki**
+
+* [Home](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/wiki)
+* [How to Run the Loop](https://github.com/osu-particle-astrophysics/GENETIS_PUEO)
+
+## Installing Software
+* [Installing IceMC](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/wiki/Installing-IceMC)
+* [Installing PueoSim](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/wiki/Installing-PueoSim)
+
