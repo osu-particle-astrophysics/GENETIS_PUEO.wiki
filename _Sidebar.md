@@ -12,6 +12,7 @@
 
 ## Future Ideas / Plans
 * [PueoSim Speedups](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/wiki/PueoSim-speedups)
+* [GA Improvements](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/wiki/GA-Improvements)
 
 ## Runs
 
