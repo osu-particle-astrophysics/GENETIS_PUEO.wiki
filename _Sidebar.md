@@ -11,7 +11,7 @@
 * [Variables of Evolved Antenna](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/wiki/Variables-of-Evolved-Antenna)
 
 ## Future Ideas / Plans
-* [Future Ideas](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/wiki/Future-Ideas)
+* [PueoSim Speedups](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/wiki/PueoSim-speedups)
 
 ## Runs
 
