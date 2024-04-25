@@ -12,3 +12,4 @@ Our GA is bottlenecked by our computationally expensive fitness evaluations. A m
 
 Seem to be called Surrogate Assisted Evolutionary Algorithms or SAEAs.
 
+![Note Apr 24, 2024 (2)](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/assets/105832162/8b289322-0acb-4091-bf9a-ede2ec548790)
