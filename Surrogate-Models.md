@@ -4,6 +4,8 @@ Our GA is bottlenecked by our computationally expensive fitness evaluations. A m
 
 [48 citations review](https://www.sciencedirect.com/science/article/pii/S0957417422025143)
 
+[Surrogate Model Optimization for Antennas](https://ieeexplore.ieee.org/document/9234660)
+
 [58 citations paper](https://www.sciencedirect.com/science/article/pii/S0020025521002395)
 
 [Cool book chapter about it](https://link.springer.com/chapter/10.1007/978-3-540-44511-1_6)
