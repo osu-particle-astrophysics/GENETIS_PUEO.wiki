@@ -15,6 +15,9 @@
 * [GA Improvements](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/wiki/GA-Improvements)
 * [Surrogate Models](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/wiki/Surrogate-Models)
 
+## Optimization
+* [Profiling PueoSim](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/wiki/Profiling-PueoSim)
+
 ## Runs
 
 
