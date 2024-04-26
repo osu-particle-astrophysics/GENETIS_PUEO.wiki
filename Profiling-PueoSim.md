@@ -44,6 +44,7 @@ Main Time-Consuming Functions In nicemc::EventGenerator::generate
 * Open the project at `/fs/ess/PAS1960/buildingPueoSim/pueoBuilder/peuoSimProfiler2`
   * The previous section is from the r003hs analysis
 
+The tutorial in the vtune gui is pretty good to figure out how to run your own analysis as well. Make sure to compile and c++ source files with the -g flag to add debugging information if you want the compiler to find source files.
 
 ## failed gprof profiling
 
