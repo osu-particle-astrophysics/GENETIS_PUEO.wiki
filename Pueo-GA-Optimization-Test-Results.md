@@ -32,25 +32,14 @@ $$
 
 These results show the average of 100 trials for 6 different configurations, with each configuration using the same corresponding initial generation for each trial. 
 
-The different configurations are, in order of performance
+The two different GA architectures in this test are the Generational Genetic Algorithm and the Steady State Genetic Algorithm.
+The Gen GA goes through evolution with set generations, creating each from the population of the previous one. However, in Steady State, the population replaces old individuals with new ones one by one. This allows for the genes of new designs to be used in the same "generation", whereas new genetic information has to wait to be uses in a generational GA
 
-* Generation GA All Selection Methods (Current)
-
-* Generational GA All Selection Methods, Forced Diversity
-
-* Steady State GA Only Tournament
-
-* Generational GA Only Tournament
-
-* Generational GA Only Tournament, Forced Diversity
-
-* Steady State GA Only Tournament, Forced Diversity
-
-![all_comparisons](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/assets/105832162/9873adb6-b188-456c-87de-1007b1c2705e)
+![all_comparisons_new](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/assets/105832162/08c325a6-2994-4f0c-945d-86b217d60fe2)
 
 
-While the top three performers show minimal differences in growth, there is a stark difference between the performance of GA's using all selection methods and those with just tournament.
+There is a stark difference between the performance of GA's using all selection methods and those with just tournament.
 
-*Additionally, even though the SSGA performed similarly in number of evaluations needed to the GGA, the loop architecture of a SSGA will have less downtime than a GGA. This allows for the SSGA to perform more evaluations per unit time than the GGA, so it could still improve the efficiency of the loop overall. (it just might be overkill)*
+*Additionally, even though the SSGA didn't perform monstrously better in number of evaluations needed compared to the GGA, the loop architecture of a SSGA will have less downtime than a GGA. This allows for the SSGA to perform more evaluations per unit time than the GGA, so it could still improve the efficiency of the loop overall.*
 
 
