@@ -28,7 +28,7 @@ $$
 
 ### Results
 
-`PATH=/users/PAS1960/dylanwells1629/peuo_optimization/RunData2`
+`PATH=/users/PAS1960/dylanwells1629/peuo_optimization/RunData`
 
 These results show the average of 100 trials for 6 different configurations, with each configuration using the same corresponding initial generation for each trial. 
 
