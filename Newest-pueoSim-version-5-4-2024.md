@@ -12,3 +12,16 @@ Additionally, the main neutrino loop seems to run slower as well. From the paral
 
 So, if there is nothing else to be done, we may need to cut back on the number of neutrinos per individual.
 
+I profiled this version of pueoSim to see exactly what was slower, and I found the main time increases were in the doResponse and addSignal functions.
+
+In the offAxisResponse function, I noticed a large portion of time was spent calculating variables that weren't used.
+
+![Screenshot 2024-05-04 174216](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/assets/105832162/c6ba8449-d5a4-4601-8541-b54a9f1b18ae)
+
+Without unused variables:
+![Screenshot 2024-05-04 173459](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/assets/105832162/20817862-0d81-441d-ae18-d6a93eb255dd)
+
+With all variables:
+![Screenshot 2024-05-04 174232](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/assets/105832162/c12d3cb1-38dc-46bd-934a-c627e6daef12)
+
+
