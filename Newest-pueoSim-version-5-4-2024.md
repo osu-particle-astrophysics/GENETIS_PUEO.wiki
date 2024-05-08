@@ -28,3 +28,4 @@ Combining two for loops:
 ![image](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/assets/105832162/dbd6c4cc-dd57-4b9b-bb7b-bb823fd6f638)
 
 
+I can't find any more glaring things that could be optimized. I'm going to check if the amplitudes that we evaluate are constant
