@@ -28,4 +28,7 @@ Combining two for loops:
 ![image](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/assets/105832162/dbd6c4cc-dd57-4b9b-bb7b-bb823fd6f638)
 
 
-I can't find any more glaring things that could be optimized. I'm going to check if the amplitudes that we evaluate are constant
+I can't find any more glaring things that could be optimized. I'm going to check if the amplitudes that we evaluate are the same for every event.
+It seems like they are. It goes through this loop for every event. Maybe we can just calculate these values for the antenna on the first pass, then simply read them in for the following loops? **This could save about 20%**
+![image](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/assets/105832162/03931f4d-75c9-4111-9fa5-05dee02cd374)
+
