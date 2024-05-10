@@ -35,3 +35,12 @@ It seems like they are. It goes through this loop for every event. Maybe we can 
 After Removing Calculating every time:
 ![image](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/assets/105832162/775df2b7-aaf6-467c-86c9-171a8956c53c)
 
+
+## New Speed
+After all of these efficiency improvements and adding in our own gains, I did a test run of 40 threads running 10,000 neutrinos each in a single job script here:
+
+`PATH=/users/PAS1960/dylanwells1629/buildingPueoSim/runOuts`
+
+The result was running 400,000 neutrinos in 2,004 secomds. 
+
+So, we've gone from 115 neutrinos per second per job to 200 neutrinos per second per job!
