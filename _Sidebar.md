@@ -18,6 +18,7 @@
 ## Optimization
 * [Profiling PueoSim](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/wiki/Profiling-PueoSim)
 * [GA Optimization Testing Results](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/wiki/Pueo-GA-Optimization-Test-Results)
+* [Optimizing PueoSim Pulled 5/4/24](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/wiki/Newest-pueoSim-version-5-4-2024/_edit)
 
 ## XF into PUEO
 * [pueoSim 1.1.0 gains](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/wiki/pueoSim-1.1.0-gains)
