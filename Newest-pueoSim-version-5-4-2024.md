@@ -49,3 +49,6 @@ So, we've gone from 115 neutrinos per second per job to 200 neutrinos per second
 
 
 Just pulled a fresh copy on May 12, and it is way faster? Weird
+
+Did the same improvements above for fresh pull (the neutrino's detected on the fresh pull are slightly different. This is true on the unmodified fresh pull. I think it comes from the rayTracer update - always conducting the raytracing. Probably more accurate.)
+![image](https://github.com/osu-particle-astrophysics/GENETIS_PUEO/assets/105832162/71353ecc-3ff9-4765-a0bf-9e6689f372f5)
