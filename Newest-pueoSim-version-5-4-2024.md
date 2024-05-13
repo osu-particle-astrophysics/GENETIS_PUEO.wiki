@@ -46,3 +46,6 @@ After all of these efficiency improvements and adding in our own gains, I did a 
 The result was running 400,000 neutrinos in 2,004 secomds. 
 
 So, we've gone from 115 neutrinos per second per job to 200 neutrinos per second per job!
+
+
+Just pulled a fresh copy on May 12, and it is way faster? Weird
