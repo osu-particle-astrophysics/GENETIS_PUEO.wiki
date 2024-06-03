@@ -25,12 +25,15 @@ Then, I ran the XFintoPueo script for the toyon to get the gain files in the pue
 | hh_az_Toyon 10 degrees     | 0.9932 |  4.856   |    1.060e-10    |
 | hh_az_Toyon 40 degrees     | 0.8444   |  2.378 |   3.002e-11        |
 
-1000 neutrinos each same seed:
+1000 neutrinos each same seed (probably not high enough to actually say anything about):
 
+Toyon PSIM
 2572.00886589 km^3 sr
 
+Toyon XF
 0 km^3 sr
 
+Random
 0.00924181356527 km^3 sr
 
 
