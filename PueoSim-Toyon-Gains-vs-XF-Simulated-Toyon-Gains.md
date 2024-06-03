@@ -15,15 +15,15 @@ Then, I ran the XFintoPueo script for the toyon to get the gain files in the pue
 |          | PSIM Toyon | XF Toyon |  Randomly Generated Design (`/fs/ess/PAS1960/HornEvoTesting2/Run_Outputs/MayTenTw3/Gain_Files/0/0`) |
 |----------|----------|----------|----------|
 |  vv_0_Toyon  |  0.3116  | 0.0001084   |  0.0001736    |
-| vv_el_Toyon 10   | 0.9932 | 0.0001075   |   0.0006360   |
-| vv_el_Toyon 40   | 0.8444   |  0.01443  | 0.002090   |
-| vv_az_Toyon 10   | 0.9867   |  0.0001075 | 0.002090   |
-| vv_az_Toyon 40   | 0.8152   |  0.01443  | 0.002090   |
+| vv_el_Toyon 10 degrees   | 0.9932 | 0.0001075   |   0.0006360   |
+| vv_el_Toyon 40 degrees     | 0.8444   |  0.01443  | 0.002090   |
+| vv_az_Toyon 10 degrees     | 0.9867   |  0.0001075 | 0.002090   |
+| vv_az_Toyon 40 degrees     | 0.8152   |  0.01443  | 0.002090   |
 |  hh_0_Toyon  |  0.3275  | 0.0001084   |    0.0001736   |
-| hh_el_Toyon 10   | 0.9867 | 4.856   |    1.060e-10    |
-| hh_el_Toyon 40   | 0.8151   |  2.378 |   3.002e-11        |
-| hh_az_Toyon 10   | 0.9932 |  4.856   |    1.060e-10    |
-| hh_az_Toyon 40   | 0.8444   |  2.378 |   3.002e-11        |
+| hh_el_Toyon 10 degrees     | 0.9867 | 4.856   |    1.060e-10    |
+| hh_el_Toyon 40 degrees     | 0.8151   |  2.378 |   3.002e-11        |
+| hh_az_Toyon 10 degrees     | 0.9932 |  4.856   |    1.060e-10    |
+| hh_az_Toyon 40 degrees     | 0.8444   |  2.378 |   3.002e-11        |
 
 1000 neutrinos each same seed:
 
